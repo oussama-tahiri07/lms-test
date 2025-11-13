@@ -65,5 +65,23 @@
   "bugs": {
     "url": "https://github.com/educational-sync/lms-connector/issues"
   },
-  "homepage": "https://github.com/educational-sync/lms-connector#readme"
+  "homepage": "https://github.com/educational-sync/lms-connector#readme",
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/index.js",
+      "!src/database/migrations/**",
+      "!src/**/index.js"
+    ],
+    "coverageDirectory": "coverage",
+    "coverageReporters": [
+      "text",
+      "lcov",
+      "html"
+    ],
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ]
+  }
 }
