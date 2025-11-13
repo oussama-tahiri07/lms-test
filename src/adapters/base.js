@@ -1,5 +1,6 @@
 const logger = require('../utils/logger');
-const pLimit = require('p-limit');
+const _pLimit = require('p-limit');
+const pLimit = (typeof _pLimit === 'function') ? _pLimit : (_pLimit && _pLimit.default) || _pLimit;
 
 class BaseAdapter {
   constructor(platform, config) {
